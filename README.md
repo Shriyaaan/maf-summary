@@ -37,6 +37,5 @@ Run without a file, it uses the maftools example data.
 - Each run overwrites earlier outputs.
 - For research and learning, not clinical use.
 
-## Sources and AI use
+## Sources 
 Library: https://github.com/PoisonAlien/maftools
-I used Claude (AI), which provided the code, this README draft and step-by-step explanations. I ran and tested it myself.
